@@ -17,7 +17,7 @@ int main(void)
             return 1;
         }
     }
-
+// Sum, highest, lowest
     for (int i = 0; i < SIZE; i++) {
         sum += scores[i];
         if (scores[i] > scores[highIdx]) highIdx = i;
@@ -25,7 +25,7 @@ int main(void)
     }
 
     average = (double)sum / SIZE;
-
+// Count scores above average
     for (int i = 0; i < SIZE; i++) {
         if (scores[i] > average) aboveCount++;
     }
