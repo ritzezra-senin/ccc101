@@ -22,6 +22,7 @@ int main(void)
     return 0;
 }
 
+// Swaps the values stored at the two addresses
 void swap(int *a, int *b)
 {
     int temp = *a;
