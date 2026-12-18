@@ -32,7 +32,7 @@ int main(void)
 
     return 0;
 }
-
+// Returns the index of target, or -1 if not found.
 int linearSearch(const int a[], int n, int target)
 {
     for (int i = 0; i < n; i++) {
@@ -42,7 +42,7 @@ int linearSearch(const int a[], int n, int target)
     }
     return -1;
 }
-
+// Sorts a[0..n-1] in ascending order.
 void bubbleSort(int a[], int n)
 {
     for (int pass = 0; pass < n - 1; pass++) {
@@ -56,7 +56,7 @@ void bubbleSort(int a[], int n)
             }
         }
         if (!swapped) {
-            break;   
+            break;   // already sorted, stop early
         }
     }
 }
